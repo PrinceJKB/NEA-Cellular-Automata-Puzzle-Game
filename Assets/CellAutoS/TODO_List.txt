@@ -1,0 +1,12 @@
+::Texture Thing::
+	-- Find n amounts of the same adjacent particles and change their 
+	-- color to each pixel in the texture (e.g. rock texture)
+
+::Change particle system to abstract class system::
+	-- Create virtual functions that are overriden for differnt particle classes
+
+::Add a callback system to useful areas of the code::
+	-- Examples: On player move; On particle move (maybe for a sound system like water sloshing)
+
+::Create particle effects system::
+	-- Basically just smaller particles that destroy themselves upon collision with non-simulated particles
